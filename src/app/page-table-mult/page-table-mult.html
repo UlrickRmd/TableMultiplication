@@ -1,0 +1,5 @@
+<div>
+<label for="n" class="me-2">Choisir une table de multiplication :</label>
+<input id="n" type="number" [(ngModel)]="n"> <!-- (1) -->
+</div>
+<app-table-multiplication [n]="n()"></app-table-multiplication> <!-- (2) -->

@@ -1,0 +1,17 @@
+<div>
+    <ul>
+        <li>Table de : {{ n() }}</li>
+        <li>
+            <pre>---------</pre>
+        </li>
+        @for (i of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; track i) {
+        <li>
+            <span>{{ n() }}</span>
+            <span>&nbsp;&nbsp;x </span>
+            <span>{{ i }}</span>
+            <span> = </span>
+            <span>{{ n() * i }}</span>
+        </li>
+        }
+    </ul>
+</div>

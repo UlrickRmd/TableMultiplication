@@ -1,0 +1,10 @@
+.tables-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tables-container app-table-multiplication {
+  flex: 0 0 calc(20% - 20px);
+}
